@@ -1,6 +1,6 @@
 # UK giffgaff SIM Card China Activation, £3 Plan vs PAYG, 3DS Fix & Keep-Number Guide (2026)
 
-[中文文档 (Chinese Guide)](README.zh.md) · [8 Free Zero-Login Browser Tools](https://getgiffgaff.com/en/tools/) · [£3 Plan vs 60p/yr PAYG](https://getgiffgaff.com/en/guides/giffgaff-3-pound-plan-china-keep-number/) · [2026 Disconnection Risk Check](https://getgiffgaff.com/tools/disconnection-risk-check/) · [Keep-Number `.ics` Reminder](https://getgiffgaff.com/tools/keep-number-reminder/) · [Network Coverage Checker](https://getgiffgaff.com/tools/network-coverage-checker/)
+[中文文档 (Chinese Guide)](README.zh.md) · [11 Free Zero-Login Browser Tools](https://getgiffgaff.com/en/tools/) · [£3 Plan vs 60p/yr PAYG](https://getgiffgaff.com/en/guides/giffgaff-3-pound-plan-china-keep-number/) · [2026 Disconnection Risk Check](https://getgiffgaff.com/tools/disconnection-risk-check/) · [Keep-Number `.ics` Reminder](https://getgiffgaff.com/tools/keep-number-reminder/) · [Network Coverage Checker](https://getgiffgaff.com/tools/network-coverage-checker/)
 
 > **Independent Community Resource**: Maintained by [getgiffgaff.com](https://getgiffgaff.com/), an independent third-party UK SIM guide and free zero-login browser tools hub. **Not affiliated with giffgaff Ltd.** Always verify current tariffs, roaming policies, PAC port-out rules, and refund windows on [giffgaff.com](https://www.giffgaff.com/) and [help.giffgaff.com](https://help.giffgaff.com/).
 
@@ -26,7 +26,7 @@ Full breakdown & how to cancel an unintended monthly plan:
 
 ---
 
-## 8 Free Zero-Login Browser Tools
+## 11 Free Zero-Login Browser Tools
 
 All utilities run client-side with zero account registration: [English Tools Hub](https://getgiffgaff.com/en/tools/) · [中文工具合集](https://getgiffgaff.com/tools/)
 
@@ -40,6 +40,9 @@ All utilities run client-side with zero account registration: [English Tools Hub
 | **UK Postcode Syntax Validator** | Validate UK postcode syntax (e.g., `SW1A 1AA`) before submitting activation forms | [Validate Postcode](https://getgiffgaff.com/tools/uk-postcode/) |
 | **G0 / G2 Cash Cost Calculator** | Compare total cash cost of unactivated white SIM (G0) vs pre-activated SIM (G2) paths | [Compare G0 vs G2](https://getgiffgaff.com/tools/g0-g2-total-cost/) |
 | **UK O2 & China Roaming Network Coverage Checker** | Check UK O2 bands, China Mobile / China Unicom roaming compatibility, and manual network selection tips | [Check Coverage](https://getgiffgaff.com/tools/network-coverage-checker/) |
+| **UK Number Formatter & Short-Code Cheat Sheet** | Convert `+44` / `07` / E.164 formats and copy official USSD/SMS codes (`*100#`, `43430`, `65075`, `1616`) | [Format Number](https://getgiffgaff.com/tools/uk-number-formatter/) |
+| **giffgaff APN Config Generator** | One-click `giffgaff.com` APN setup fields for iPhone, Samsung, Pixel, Xiaomi, and Huawei | [Generate APN](https://getgiffgaff.com/tools/apn-config-generator/) |
+| **China Phone Overseas SIM/eSIM Checker (140+ Models)** | Check physical SIM slot vs eSIM adapter requirements across 140+ mainland China phone models | [Check Phone](https://getgiffgaff.com/tools/china-phone-sim-compatibility/) |
 
 ---
 
@@ -151,10 +154,11 @@ Prefer a browser-based calculator with no command line needed? Use the free zero
 
 ## Additional Resources
 
-- **All 8 Free Browser Tools (EN / ZH)**: [getgiffgaff.com/en/tools/](https://getgiffgaff.com/en/tools/) · [getgiffgaff.com/tools/](https://getgiffgaff.com/tools/)
+- **All 11 Free Browser Tools (EN / ZH)**: [getgiffgaff.com/en/tools/](https://getgiffgaff.com/en/tools/) · [getgiffgaff.com/tools/](https://getgiffgaff.com/tools/)
 - **G0 Unactivated vs G2 Pre-Activated Cash Cost**: [G0/G2 Total Cost Calculator](https://getgiffgaff.com/tools/g0-g2-total-cost/)
 - **Full Chinese Documentation & FAQ**: [getgiffgaff.com/guides/](https://getgiffgaff.com/guides/) · [getgiffgaff.com/qa/](https://getgiffgaff.com/qa/)
-- **Physical SIM & Digital Voucher Options**: [getgiffgaff.com/shop/](https://getgiffgaff.com/shop/)
+- **2026 Roaming Disconnection & Refund Appeal Templates**: [giffgaff Ban / Termination PAC & Credit Refund Guide](https://getgiffgaff.com/guides/giffgaff-ban-refund/)
+- **Physical SIM & Digital Voucher Options**: [English Shop Hub](https://getgiffgaff.com/en/shop/) · [G2 Pre-Activated SIM (¥218)](https://getgiffgaff.com/shop/giffgaff-g2/) · [G0 + £10 Official Voucher Combo (¥248)](https://getgiffgaff.com/en/shop/giffgaff-g0-voucher-combo/)
 
 ## License
 

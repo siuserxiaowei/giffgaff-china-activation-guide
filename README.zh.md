@@ -1,6 +1,6 @@
 # 2026 英国 giffgaff 国内激活、£3 套餐避坑、3DS 拒付解决与保号指南
 
-[English Version](README.md) · [8 个免费免登录工具合集](https://getgiffgaff.com/tools/) · [£3 月套餐 vs £0 PAYG 对比](https://getgiffgaff.com/guides/giffgaff-3-pound-plan-china-keep-number/) · [2026 停机风险自测](https://getgiffgaff.com/tools/disconnection-risk-check/) · [180 天保号日历 (`.ics`)](https://getgiffgaff.com/tools/keep-number-reminder/) · [网络覆盖检测](https://getgiffgaff.com/tools/network-coverage-checker/)
+[English Version](README.md) · [11 个免费免登录工具合集](https://getgiffgaff.com/tools/) · [£3 月套餐 vs £0 PAYG 对比](https://getgiffgaff.com/guides/giffgaff-3-pound-plan-china-keep-number/) · [2026 停机风险自测](https://getgiffgaff.com/tools/disconnection-risk-check/) · [180 天保号日历 (`.ics`)](https://getgiffgaff.com/tools/keep-number-reminder/) · [网络覆盖检测](https://getgiffgaff.com/tools/network-coverage-checker/)
 
 > **独立声明**：本项目由独立第三方英国 SIM 教程与免费工具站 [getgiffgaff.com](https://getgiffgaff.com/) 维护，**非英国 giffgaff Ltd. 官方组织**。最新资费、漫游政策、PAC 携号转网与退款窗口请以 [giffgaff.com](https://www.giffgaff.com/) 官方公告为准。
 
@@ -35,6 +35,9 @@
 | **英国邮编格式校验器** | 激活填表前校验英国 Postcode 格式（如 `SW1A 1AA`） | [校验邮编](https://getgiffgaff.com/tools/uk-postcode/) |
 | **G0 白卡 / G2 成品卡现金成本试算** | 对比未激活空白卡（G0）与已激活卡（G2）的购卡及首年总成本 | [对比成本](https://getgiffgaff.com/tools/g0-g2-total-cost/) |
 | **英国 O2 与中国漫游网络覆盖检测** | 核查英国 O2 频段及国内移动/联通漫游信号兼容与手动选网建议 | [检测覆盖](https://getgiffgaff.com/tools/network-coverage-checker/) |
+| **英国号码格式转换与官方短码速查** | 一键转换 `+44` / `07` / E.164 格式并复制官方查余额/转网短码（`*100#`、`65075`） | [格式转换](https://getgiffgaff.com/tools/uk-number-formatter/) |
+| **giffgaff APN 一键配置生成器** | 按 iPhone / 三星 / Pixel / 小米 / 华为机型生成精确 `giffgaff.com` APN 参数 | [生成 APN](https://getgiffgaff.com/tools/apn-config-generator/) |
+| **140+ 国行手机海外卡与 eSIM 兼容查询** | 核查国行双实体卡、纯 eSIM 及写卡器适配方案 | [查询机型](https://getgiffgaff.com/tools/china-phone-sim-compatibility/) |
 
 ---
 
@@ -66,7 +69,9 @@
 - **30 天 PAC 携号转网 & 90 天余额退款窗口**：如遇停机预警或销户流程，可在有效窗口内申请 **30 天有效期 PAC 码**转出号码，并在 **90 天内**联系官方 Agent 申请符合条件的未使用 Credit 余额退款。
 - **2026 低成本保号卡横评（英国 giffgaff vs 新西兰 One NZ 360 天 vs 美国 ENC）**：[中文完整对比](https://getgiffgaff.com/guides/low-cost-keep-number-sim-giffgaff-one-nz-enc/) · [English Comparison](https://getgiffgaff.com/en/guides/low-cost-keep-number-sim-giffgaff-one-nz-enc/)
 - **新加坡银行开户手机号（OCBC / DBS / UOB Digital Token）**：[2026 新加坡银行开户手机号实务指南](https://getgiffgaff.com/guides/singapore-bank-account-phone-number-2026/)
+- **2026 封号清退与余额退款英文申诉模板（3 份一键复制）**：[giffgaff 封号清退与退款教程（PAC + Deadlock Letter 模板）](https://getgiffgaff.com/guides/giffgaff-ban-refund/)
 - **漫游停机与备选方案总览**：[2026 giffgaff 长期海外漫游停机与备选方案](https://getgiffgaff.com/guides/giffgaff-2026-overseas-disconnection-alternatives/)
+- **高性价比主力卡型参考**：[G2 已开通含余额卡（¥218）](https://getgiffgaff.com/shop/giffgaff-g2/) · [G0 白卡 + £10 官方充值券套装（¥248）](https://getgiffgaff.com/shop/giffgaff-g0-voucher-combo/)
 
 ---
 
