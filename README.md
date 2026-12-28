@@ -9,6 +9,18 @@
 
 **Quick Hubs**: [12 Free Browser Tools (EN)](https://getgiffgaff.com/en/tools/) · [12 个免费工具 (ZH)](https://getgiffgaff.com/tools/) · [English Guide Hub](https://getgiffgaff.com/en/) · [Sibling Repo: Keep-Number & Troubleshooting Manual](https://github.com/siuserxiaowei/giffgaff-keep-number-guide)
 
+### 🧰 Top 3 Free Browser Tools (100% Client-Side · Zero PII)
+
+All tools run locally inside your browser — no account, no upload, no phone number or ICCID stored:
+
+| Tool | What it checks | Open |
+| :--- | :--- | :--- |
+| **China Phone SIM Compatibility Checker** | 30-second check for mainland-China / HK / US handsets across physical SIM & eSIM (incl. China iPhone Air eSIM-only edge case) | [Open tool](https://getgiffgaff.com/en/tools/china-phone-sim-compatibility/?utm_source=dist_github) |
+| **Offline ICCID / EID Decoder** | Decodes 18–20-digit ICCID (Luhn) and validates 32-digit eSIM EID (GSMA SGP.22 ISO 7064 Mod-97) offline | [Open tool](https://getgiffgaff.com/en/tools/iccid-eid-decoder/?utm_source=dist_github) |
+| **5th-Month Keep-Number Calendar (.ics)** | Enter your last chargeable activity date and export an `.ics` reminder before the 6-calendar-month dormancy window | [Open tool](https://getgiffgaff.com/en/tools/keep-number-reminder/?utm_source=dist_github) |
+
+> Full 12-tool directory: [English Tools Hub](https://getgiffgaff.com/en/tools/?utm_source=dist_github). Prefer CLI? Use the bundled zero-dependency Python `.ics` script in Section 3 below.
+
 > **Independent Third-Party Disclosure**: Maintained by [getgiffgaff.com](https://getgiffgaff.com/), an independent third-party bilingual UK/HK/US SIM reference, zero-login browser tools hub, and physical SIM / official voucher retail support site. **Not affiliated with, endorsed by, or acting on behalf of giffgaff Ltd., Virgin Media O2, China Telecom Americas (ENC Mobile), or any telecom carrier.** Always verify live carrier tariffs, Term 2.9 roaming rules, PAC port-out eligibility, and credit refund policies directly on [giffgaff.com](https://www.giffgaff.com/) and [help.giffgaff.com](https://help.giffgaff.com/).
 
 A developer-grade, zero-fluff reference manual and zero-dependency `.ics` calendar generator for activating a **UK `+44` giffgaff physical SIM or eSIM** outside the UK, resolving mainland China bank card 3DS2 declines via official 16-digit vouchers, preventing silent Pay-As-You-Go (PAYG) balance drains, and maintaining long-term number health in **2026–2027**.
