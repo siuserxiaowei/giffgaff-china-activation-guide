@@ -1,13 +1,13 @@
 # UK giffgaff SIM China Activation, 3DS Fix, Roaming & Keep-Number Guide (2026–2027 Flagship Edition)
 
 [![Updated](https://img.shields.io/badge/Updated-2026--12%20%7C%202027%20Ready-0f766e)](https://getgiffgaff.com/en/)
-[![Zero-Login Tools](https://img.shields.io/badge/Browser%20Tools-12%20Free%20%26%20Offline--First-1d4ed8)](https://getgiffgaff.com/en/tools/)
+[![Zero-Login Tools](https://img.shields.io/badge/Browser%20Tools-12%20Free%20%26%20Offline--First-1d4ed8)](https://getgiffgaff.com/en/tools/?utm_source=dist_github)
 [![Python Script](https://img.shields.io/badge/CLI%20Tool-Python%203%20Stdlib%20.ics-3776ab)](#3-built-in-cli-tool-5th-month-keep-number-ics-calendar-generator)
 [![License: MIT](https://img.shields.io/badge/License-MIT-slate)](LICENSE)
 
 **Languages**: **English** · **[简体中文 (Chinese Flagship Guide)](README.zh.md)**
 
-**Quick Hubs**: [12 Free Browser Tools (EN)](https://getgiffgaff.com/en/tools/) · [12 个免费工具 (ZH)](https://getgiffgaff.com/tools/) · [English Guide Hub](https://getgiffgaff.com/en/) · [Sibling Repo: Keep-Number & Troubleshooting Manual](https://github.com/siuserxiaowei/giffgaff-keep-number-guide)
+**Quick Hubs**: [12 Free Browser Tools (EN)](https://getgiffgaff.com/en/tools/?utm_source=dist_github) · [12 个免费工具 (ZH)](https://getgiffgaff.com/tools/?utm_source=dist_github) · [English Guide Hub](https://getgiffgaff.com/en/) · [Sibling Repo: Keep-Number & Troubleshooting Manual](https://github.com/siuserxiaowei/giffgaff-keep-number-guide)
 
 ### 🧰 Top 3 Free Browser Tools (100% Client-Side · Zero PII)
 
@@ -45,7 +45,7 @@ A developer-grade, zero-fluff reference manual and zero-dependency `.ics` calend
 
 1. **Verify Carrier Lock & Handset Hardware**:
    - Confirm your phone is SIM-unlocked (iOS: *Settings → General → About → Carrier Lock → No SIM restrictions*).
-   - Check regional SIM/eSIM constraints first using the [China Phone & Overseas SIM Compatibility Checker](https://getgiffgaff.com/tools/china-phone-sim-compatibility/) and [eSIM Compatibility Checker](https://getgiffgaff.com/tools/esim-compatibility/).
+   - Check regional SIM/eSIM constraints first using the [China Phone & Overseas SIM Compatibility Checker](https://getgiffgaff.com/en/tools/china-phone-sim-compatibility/?utm_source=dist_github) and [eSIM Compatibility Checker](https://getgiffgaff.com/tools/esim-compatibility/).
 2. **Open Official Activation (`giffgaff.com/activate`)**:
    - Enter the **6-digit activation code** printed on the card carrier (or 13/19-digit SIM serial/SSN).
    - Encountering a Cloudflare `Access Denied` block from your network/VPN? Follow the [giffgaff Activate Access Denied Fix](https://getgiffgaff.com/en/guides/giffgaff-activate-access-denied-fix/).
@@ -105,7 +105,7 @@ python3 scripts/generate_reminder_ics.py \
 - `--number "+447xxxxxxxxx"`: Optional phone label embedded in the calendar event title for multi-SIM holders.
 - `--output PATH`: Output `.ics` filename (default: `giffgaff-keep-number-reminder.ics`), compatible with Apple Calendar, Google Calendar, and Outlook.
 
-> Prefer a zero-install browser version with chargeable-action checklists? Use **[getgiffgaff.com/tools/keep-number-reminder/](https://getgiffgaff.com/tools/keep-number-reminder/)**.
+> Prefer a browser reminder? [Generate a keep-number reminder](https://getgiffgaff.com/en/tools/keep-number-reminder/?utm_source=dist_github) and add the date to your calendar. The reminder does not confirm that your number is active.
 
 ---
 
@@ -116,7 +116,7 @@ If you purchase a pre-activated SIM (such as the `¥218` G2 Credit SIM) to skip 
 1. **Rebind Account Email**: Log in at `giffgaff.com/profile/details`, replace the initial activation email with your own permanent personal email, and verify the email OTP.
 2. **Reset Account Password**: Set a unique, high-entropy password in your password manager so only you control dashboard & SIM Swap access.
 3. **Audit Plan & Auto-Topup Switches**: Under *Payment details*, verify **Auto top-up = OFF**, **Recurring plan = OFF**, and confirm no third-party payment method is saved.
-4. **Apply Phone Anti-Drain Settings & Export `.ics` Reminder**: Disable Data Roaming + iMessage `+44` SMS registration on your phone, check the card's original activation date, and export your 5th-month keep-number alert via the [`.ics` Keep-Number Reminder Tool](https://getgiffgaff.com/tools/keep-number-reminder/).
+4. **Apply Phone Anti-Drain Settings & Export `.ics` Reminder**: Disable Data Roaming + iMessage `+44` SMS registration on your phone, check the card's original activation date, and export your 5th-month keep-number alert via the [`.ics` Keep-Number Reminder Tool](https://getgiffgaff.com/en/tools/keep-number-reminder/?utm_source=dist_github).
 
 Full security walkthrough: [Pre-Activated giffgaff SIM Safety & 4-Step Handover Guide (ZH)](https://getgiffgaff.com/guides/giffgaff-pre-activated-sim-safety-handover/).
 
@@ -157,7 +157,7 @@ Full security walkthrough: [Pre-Activated giffgaff SIM Safety & 4-Step Handover 
 - **Deleted eSIM Abroad**:
   - giffgaff **does not use reusable static eSIM QR codes**; deleted eSIMs can only be re-provisioned inside the official giffgaff App on compatible native-eSIM hardware (with email 2FA) or recovered onto a physical G0 Blank SIM via SIM Swap. Details: [Deleted giffgaff eSIM Recovery](https://getgiffgaff.com/en/guides/giffgaff-esim-deleted-reinstall/).
 - **Verify Unknown SIM ICCID / Handset EID Offline**:
-  - Check whether an unlabelled 18–20 digit SIM ICCID is O2/giffgaff (`894411...`) or verify a 32-digit eSIM EID checksum (including GSMA check-digit comparison) locally with the [Offline ICCID & EID Decoder](https://getgiffgaff.com/tools/iccid-eid-decoder/) and [ICCID Serial Lookup Guide](https://getgiffgaff.com/en/guides/giffgaff-iccid-sim-serial-number-lookup/).
+  - Check whether an unlabelled 18–20 digit SIM ICCID is O2/giffgaff (`894411...`) or verify a 32-digit eSIM EID checksum (including GSMA check-digit comparison) locally with the [Offline ICCID & EID Decoder](https://getgiffgaff.com/en/tools/iccid-eid-decoder/?utm_source=dist_github) and [ICCID Serial Lookup Guide](https://getgiffgaff.com/en/guides/giffgaff-iccid-sim-serial-number-lookup/).
 
 ---
 
@@ -167,11 +167,11 @@ Full security walkthrough: [Pre-Activated giffgaff SIM Safety & 4-Step Handover 
 
 Every utility runs locally in your browser with **zero registration, zero server-side phone/ICCID logging, and bilingual UI**:
 
-👉 **Hubs**: [English Tools Hub (`/en/tools/`)](https://getgiffgaff.com/en/tools/) · [中文工具中心 (`/tools/`)](https://getgiffgaff.com/tools/)
+👉 **Hubs**: [English Tools Hub (`/en/tools/`)](https://getgiffgaff.com/en/tools/?utm_source=dist_github) · [中文工具中心 (`/tools/`)](https://getgiffgaff.com/tools/?utm_source=dist_github)
 
 | # | Tool Name | What It Solves | Canonical Tool URL |
 | :---: | :--- | :--- | :--- |
-| 1 | **China Phone & Overseas SIM / eSIM Compatibility Checker** | Audits 9 handset sale regions (China/HK/US/Global iPhone & Android) across 6 overseas SIM types, native eSIM limits & physical eSIM adapter boundaries | [Open Checker](https://getgiffgaff.com/tools/china-phone-sim-compatibility/) |
+| 1 | **China Phone & Overseas SIM / eSIM Compatibility Checker** | Audits 9 handset sale regions (China/HK/US/Global iPhone & Android) across 6 overseas SIM types, native eSIM limits & physical eSIM adapter boundaries | [Open Checker](https://getgiffgaff.com/en/tools/china-phone-sim-compatibility/?utm_source=dist_github) |
 | 2 | **30-Second Smart Overseas SIM Selector** | Filters UK (`+44`), HK (`+852`), and US (`+1`) options across our 35-SKU reference catalog by phone tray hardware, use case, and budget | [Launch Selector](https://getgiffgaff.com/tools/sim-selector/) |
 | 3 | **giffgaff eSIM & Device Compatibility Checker** | Verifies exact handset models & regions (including **eSIM-only China-mainland iPhone Air** and US eSIM-only iPhones) before SIM/eSIM setup | [Verify Device](https://getgiffgaff.com/tools/esim-compatibility/) |
 | 4 | **UK Postcode Format Validator & Activation Helper** | Locally validates BS 7666 UK postcode syntax (e.g., `SW1A 1AA`) and compliant address-entry rules prior to SIM activation | [Validate Postcode](https://getgiffgaff.com/tools/uk-postcode/) |
@@ -179,10 +179,10 @@ Every utility runs locally in your browser with **zero registration, zero server
 | 6 | **giffgaff China PAYG Roaming Cost Calculator** | Estimates mainland China PAYG credit burn (`30p`/SMS, `20p`/MB data, `£1`/min calls, `£0` incoming SMS) vs 30-day Travel Data Add-ons | [Calculate Roaming](https://getgiffgaff.com/tools/china-roaming-cost/) |
 | 7 | **UK Network Coverage & China Roaming Signal Checker** | Checks UK O2 host network routing plus OS-specific China Mobile / China Unicom Manual Roam steps and anti-leak cellular settings | [Check Signal](https://getgiffgaff.com/tools/network-coverage-checker/) |
 | 8 | **giffgaff 2026 Disconnection Risk & Alternatives Checker** | Separates 6-calendar-month inactivity from Term 2.9 extended overseas roaming exposure, with 30-day PAC & 90-day refund action steps | [Run Diagnostic](https://getgiffgaff.com/tools/disconnection-risk-check/) |
-| 9 | **giffgaff Keep-Number Calendar Reminder (`.ics`)** | Checks qualifying chargeable events and exports a 5th-calendar-month `.ics` alert ahead of giffgaff's 6-calendar-month deactivation cutoff | [Export `.ics`](https://getgiffgaff.com/tools/keep-number-reminder/) |
+| 9 | **giffgaff Keep-Number Calendar Reminder (`.ics`)** | Checks qualifying chargeable events and exports a 5th-calendar-month `.ics` alert ahead of giffgaff's 6-calendar-month deactivation cutoff | [Export `.ics`](https://getgiffgaff.com/en/tools/keep-number-reminder/?utm_source=dist_github) |
 | 10 | **giffgaff APN Config Generator & Manual Roam Helper** | Generates official giffgaff APN parameters (`giffgaff.com` / `gg` / `p` / MCC `234` / MNC `10`) and iOS/Android Manual Roam instructions | [Generate APN](https://getgiffgaff.com/tools/apn-config-generator/) |
 | 11 | **UK `+44` Mobile Number Formatter & Shortcodes Reference** | Converts `07xxx`, `+44 7xxx`, and E.164 formats locally for banking/AI forms, plus official shortcodes (`*100#`, `43430`, `43431`, `1626`, `65075`) | [Format `+44`](https://getgiffgaff.com/tools/uk-number-formatter/) |
-| 12 | **Offline ICCID & 32-Digit EID Decoder (Luhn + Mod-97)** | Validates 18–20 digit SIM ICCIDs via Luhn checksum with UK/HK/US carrier prefix hints, and verifies 32-digit eSIM EIDs via GSMA SGP.22 ISO 7064 Mod-97 | [Decode ICCID/EID](https://getgiffgaff.com/tools/iccid-eid-decoder/) |
+| 12 | **Offline ICCID & 32-Digit EID Decoder (Luhn + Mod-97)** | Validates 18–20 digit SIM ICCIDs via Luhn checksum with UK/HK/US carrier prefix hints, and verifies 32-digit eSIM EIDs via GSMA SGP.22 ISO 7064 Mod-97 | [Decode ICCID/EID](https://getgiffgaff.com/en/tools/iccid-eid-decoder/?utm_source=dist_github) |
 
 ### 7.2 2026–2027 Physical SIM Real-World Use-Case Quick Reference
 
@@ -209,7 +209,7 @@ Every utility runs locally in your browser with **zero registration, zero server
 
 ### 7.4 Further Bilingual Guides & Official References
 
-- **12 Zero-Login Browser Tools**: [English Hub (`/en/tools/`)](https://getgiffgaff.com/en/tools/) · [中文工具中心 (`/tools/`)](https://getgiffgaff.com/tools/)
+- **12 Zero-Login Browser Tools**: [English Hub (`/en/tools/`)](https://getgiffgaff.com/en/tools/?utm_source=dist_github) · [中文工具中心 (`/tools/`)](https://getgiffgaff.com/tools/?utm_source=dist_github)
 - **Overseas SIM Comparison Hub (35-SKU Reference Catalog)**: [getgiffgaff.com/compare/](https://getgiffgaff.com/compare/) · [35-SIM Reference Matrix](https://getgiffgaff.com/guides/sim-compare-matrix/)
 - **Transparent Reference Catalog (10 Active Transparent SKUs & Manual-Inquiry Tiers)**: [English Shop (`/en/shop/`)](https://getgiffgaff.com/en/shop/) · [中文商城 (`/shop/`)](https://getgiffgaff.com/shop/) · [Enterprise / Team Procurement](https://getgiffgaff.com/enterprise/)
 - **Sibling Open-Source Manual**: [siuserxiaowei/giffgaff-keep-number-guide](https://github.com/siuserxiaowei/giffgaff-keep-number-guide)
