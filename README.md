@@ -45,13 +45,13 @@ A developer-grade, zero-fluff reference manual and zero-dependency `.ics` calend
 
 1. **Verify Carrier Lock & Handset Hardware**:
    - Confirm your phone is SIM-unlocked (iOS: *Settings → General → About → Carrier Lock → No SIM restrictions*).
-   - Check regional SIM/eSIM constraints first using the [China Phone & Overseas SIM Compatibility Checker](https://getgiffgaff.com/en/tools/china-phone-sim-compatibility/?utm_source=dist_github) and [eSIM Compatibility Checker](https://getgiffgaff.com/tools/esim-compatibility/).
+   - Check regional SIM/eSIM constraints first using the [China Phone & Overseas SIM Compatibility Checker](https://getgiffgaff.com/en/tools/china-phone-sim-compatibility/?utm_source=dist_github) and [eSIM Compatibility Checker](https://getgiffgaff.com/en/tools/esim-compatibility/?utm_source=dist_github).
 2. **Open Official Activation (`giffgaff.com/activate`)**:
    - Enter the **6-digit activation code** printed on the card carrier (or 13/19-digit SIM serial/SSN).
    - Encountering a Cloudflare `Access Denied` block from your network/VPN? Follow the [giffgaff Activate Access Denied Fix](https://getgiffgaff.com/en/guides/giffgaff-activate-access-denied-fix/).
 3. **Register a Permanent Email & Valid UK Postcode Format**:
    - Bind a long-term personal email you control permanently—giffgaff uses email OTPs for login 2FA, eSIM re-issue, and SIM Swap verification.
-   - Check BS 7666 postcode syntax locally (never use fake address generators) with the [UK Postcode Format Validator](https://getgiffgaff.com/tools/uk-postcode/).
+   - Check BS 7666 postcode syntax locally (never use fake address generators) with the [UK Postcode Format Validator](https://getgiffgaff.com/en/tools/uk-postcode/?utm_source=dist_github).
 4. **Select Pay As You Go (`£0`/Month — No Monthly Plan)**:
    - Scroll past the monthly UK/EU bundles to the very bottom of the plan selection screen and click **Pay as you go (`No monthly plan`)**. Monthly rolling plans do not cover China roaming and will burn out every 30 days.
 5. **Complete the `£10` Minimum Top-Up — China Bank Card 3DS2 Decline Workaround**:
@@ -127,7 +127,7 @@ Full security walkthrough: [Pre-Activated giffgaff SIM Safety & 4-Step Handover 
 ### 5.1 Six-Calendar-Month Inactivity vs Term 2.9 Extended Overseas Roaming
 - **6-Calendar-Month Inactivity Rule**: Per [giffgaff's official deactivation policy](https://help.giffgaff.com/en/articles/242797-understanding-why-your-number-has-been-deactivated), you must complete at least **1 qualifying chargeable event** (outbound cellular call/SMS, chargeable data session, or credit/plan purchase) every **6 calendar months**. Passive incoming OTP texts and Wi-Fi RCS chats do **not** qualify—confirm actual `30p` balance deduction on your [Usage Statement](https://getgiffgaff.com/en/guides/giffgaff-usage-statement-balance-check/).
 - **Term 2.9 Extended Roaming Policy Exposure**: Under [giffgaff Terms & Conditions](https://www.giffgaff.com/boiler-plate/terms) (Section 2.9), giffgaff services are intended primarily for UK residents with periodic travel. Numbers roaming permanently outside the UK without UK network presence carry policy-review or roaming-restriction risk **even if** 6-month SMS keep-alive texts are sent.
-  - **Mitigation**: Keep PAYG credit modest (`~£10` range, avoid over-topping `£50+`), enable TOTP Authenticator / Passkeys immediately, and audit your risk profile with the [2026 Disconnection Risk & Alternatives Checker](https://getgiffgaff.com/tools/disconnection-risk-check/).
+  - **Mitigation**: Keep PAYG credit modest (`~£10` range, avoid over-topping `£50+`), enable TOTP Authenticator / Passkeys immediately, and audit your risk profile with the [2026 Disconnection Risk & Alternatives Checker](https://getgiffgaff.com/en/tools/disconnection-risk-check/?utm_source=dist_github).
 
 ### 5.2 Post-Deactivation Rescue: 30-Day PAC & 90-Day Credit Refund Windows
 - Once a giffgaff SIM is deactivated for inactivity, it **cannot be reactivated on giffgaff**, **but two official rescue windows apply**:
@@ -150,9 +150,9 @@ Full security walkthrough: [Pre-Activated giffgaff SIM Safety & 4-Step Handover 
 
 - **No Signal / Stuck on "No Service" in China**:
   1. Confirm your dashboard shows an assigned `+44 7xxx` number (unactivated SIMs show no roaming bars).
-  2. Run a **Manual Roam**: disable *Automatic Network Selection*, manually select **China Mobile** or **China Unicom**, toggle Airplane Mode for 15 seconds, or generate APN settings (`giffgaff.com` / `gg` / `p`) via the [APN Config Generator & Manual Roam Helper](https://getgiffgaff.com/tools/apn-config-generator/).
+  2. Run a **Manual Roam**: disable *Automatic Network Selection*, manually select **China Mobile** or **China Unicom**, toggle Airplane Mode for 15 seconds, or generate APN settings (`giffgaff.com` / `gg` / `p`) via the [APN Config Generator & Manual Roam Helper](https://getgiffgaff.com/en/tools/apn-config-generator/?utm_source=dist_github).
 - **Not Receiving Verification SMS**:
-  - Format your number without the UK domestic leading `0` using the [UK `+44` Mobile Number Formatter](https://getgiffgaff.com/tools/uk-number-formatter/).
+  - Format your number without the UK domestic leading `0` using the [UK `+44` Mobile Number Formatter](https://getgiffgaff.com/en/tools/uk-number-formatter/?utm_source=dist_github).
   - Check Android built-in overseas/spam SMS quarantine folders. Full matrix: [SMS Verification Troubleshooting (EN)](https://getgiffgaff.com/en/guides/giffgaff-sms-verification-troubleshoot/).
 - **Deleted eSIM Abroad**:
   - giffgaff **does not use reusable static eSIM QR codes**; deleted eSIMs can only be re-provisioned inside the official giffgaff App on compatible native-eSIM hardware (with email 2FA) or recovered onto a physical G0 Blank SIM via SIM Swap. Details: [Deleted giffgaff eSIM Recovery](https://getgiffgaff.com/en/guides/giffgaff-esim-deleted-reinstall/).
@@ -172,16 +172,16 @@ Every utility runs locally in your browser with **zero registration, zero server
 | # | Tool Name | What It Solves | Canonical Tool URL |
 | :---: | :--- | :--- | :--- |
 | 1 | **China Phone & Overseas SIM / eSIM Compatibility Checker** | Audits 9 handset sale regions (China/HK/US/Global iPhone & Android) across 6 overseas SIM types, native eSIM limits & physical eSIM adapter boundaries | [Open Checker](https://getgiffgaff.com/en/tools/china-phone-sim-compatibility/?utm_source=dist_github) |
-| 2 | **30-Second Smart Overseas SIM Selector** | Filters UK (`+44`), HK (`+852`), and US (`+1`) options across our 4 UK + 6 HK/US curated lineup by phone tray hardware, use case, and budget | [Launch Selector](https://getgiffgaff.com/tools/sim-selector/) |
-| 3 | **giffgaff eSIM & Device Compatibility Checker** | Verifies exact handset models & regions (including **eSIM-only China-mainland iPhone Air** and US eSIM-only iPhones) before SIM/eSIM setup | [Verify Device](https://getgiffgaff.com/tools/esim-compatibility/) |
-| 4 | **UK Postcode Format Validator & Activation Helper** | Locally validates BS 7666 UK postcode syntax (e.g., `SW1A 1AA`) and compliant address-entry rules prior to SIM activation | [Validate Postcode](https://getgiffgaff.com/tools/uk-postcode/) |
-| 5 | **giffgaff G0 / G2 Cash Cost Calculator** | Compares single-path CNY cash outlay across G2 Pre-Activated (`¥218`), G0 + `£10` Voucher Combo (`¥248`), and G0 Blank (`¥89`) with separate GBP balance tracking | [Compare G0 vs G2](https://getgiffgaff.com/tools/g0-g2-total-cost/) |
-| 6 | **giffgaff China PAYG Roaming Cost Calculator** | Estimates mainland China PAYG credit burn (`30p`/SMS, `20p`/MB data, `£1`/min calls, `£0` incoming SMS) vs 30-day Travel Data Add-ons | [Calculate Roaming](https://getgiffgaff.com/tools/china-roaming-cost/) |
-| 7 | **UK Network Coverage & China Roaming Signal Checker** | Checks UK O2 host network routing plus OS-specific China Mobile / China Unicom Manual Roam steps and anti-leak cellular settings | [Check Signal](https://getgiffgaff.com/tools/network-coverage-checker/) |
-| 8 | **giffgaff 2026 Disconnection Risk & Alternatives Checker** | Separates 6-calendar-month inactivity from Term 2.9 extended overseas roaming exposure, with 30-day PAC & 90-day refund action steps | [Run Diagnostic](https://getgiffgaff.com/tools/disconnection-risk-check/) |
+| 2 | **30-Second Smart Overseas SIM Selector** | Filters UK (`+44`), HK (`+852`), and US (`+1`) options across our 4 UK + 6 HK/US curated lineup by phone tray hardware, use case, and budget | [Launch Selector](https://getgiffgaff.com/en/tools/sim-selector/?utm_source=dist_github) |
+| 3 | **giffgaff eSIM & Device Compatibility Checker** | Verifies exact handset models & regions (including **eSIM-only China-mainland iPhone Air** and US eSIM-only iPhones) before SIM/eSIM setup | [Verify Device](https://getgiffgaff.com/en/tools/esim-compatibility/?utm_source=dist_github) |
+| 4 | **UK Postcode Format Validator & Activation Helper** | Locally validates BS 7666 UK postcode syntax (e.g., `SW1A 1AA`) and compliant address-entry rules prior to SIM activation | [Validate Postcode](https://getgiffgaff.com/en/tools/uk-postcode/?utm_source=dist_github) |
+| 5 | **giffgaff G0 / G2 Cash Cost Calculator** | Compares single-path CNY cash outlay across G2 Pre-Activated (`¥218`), G0 + `£10` Voucher Combo (`¥248`), and G0 Blank (`¥89`) with separate GBP balance tracking | [Compare G0 vs G2](https://getgiffgaff.com/en/tools/g0-g2-total-cost/?utm_source=dist_github) |
+| 6 | **giffgaff China PAYG Roaming Cost Calculator** | Estimates mainland China PAYG credit burn (`30p`/SMS, `20p`/MB data, `£1`/min calls, `£0` incoming SMS) vs 30-day Travel Data Add-ons | [Calculate Roaming](https://getgiffgaff.com/en/tools/china-roaming-cost/?utm_source=dist_github) |
+| 7 | **UK Network Coverage & China Roaming Signal Checker** | Checks UK O2 host network routing plus OS-specific China Mobile / China Unicom Manual Roam steps and anti-leak cellular settings | [Check Signal](https://getgiffgaff.com/en/tools/network-coverage-checker/?utm_source=dist_github) |
+| 8 | **giffgaff 2026 Disconnection Risk & Alternatives Checker** | Separates 6-calendar-month inactivity from Term 2.9 extended overseas roaming exposure, with 30-day PAC & 90-day refund action steps | [Run Diagnostic](https://getgiffgaff.com/en/tools/disconnection-risk-check/?utm_source=dist_github) |
 | 9 | **giffgaff Keep-Number Calendar Reminder (`.ics`)** | Checks qualifying chargeable events and exports a 5th-calendar-month `.ics` alert ahead of giffgaff's 6-calendar-month deactivation cutoff | [Export `.ics`](https://getgiffgaff.com/en/tools/keep-number-reminder/?utm_source=dist_github) |
-| 10 | **giffgaff APN Config Generator & Manual Roam Helper** | Generates official giffgaff APN parameters (`giffgaff.com` / `gg` / `p` / MCC `234` / MNC `10`) and iOS/Android Manual Roam instructions | [Generate APN](https://getgiffgaff.com/tools/apn-config-generator/) |
-| 11 | **UK `+44` Mobile Number Formatter & Shortcodes Reference** | Converts `07xxx`, `+44 7xxx`, and E.164 formats locally for banking/AI forms, plus official shortcodes (`*100#`, `43430`, `43431`, `1626`, `65075`) | [Format `+44`](https://getgiffgaff.com/tools/uk-number-formatter/) |
+| 10 | **giffgaff APN Config Generator & Manual Roam Helper** | Generates official giffgaff APN parameters (`giffgaff.com` / `gg` / `p` / MCC `234` / MNC `10`) and iOS/Android Manual Roam instructions | [Generate APN](https://getgiffgaff.com/en/tools/apn-config-generator/?utm_source=dist_github) |
+| 11 | **UK `+44` Mobile Number Formatter & Shortcodes Reference** | Converts `07xxx`, `+44 7xxx`, and E.164 formats locally for banking/AI forms, plus official shortcodes (`*100#`, `43430`, `43431`, `1626`, `65075`) | [Format `+44`](https://getgiffgaff.com/en/tools/uk-number-formatter/?utm_source=dist_github) |
 | 12 | **Offline ICCID & 32-Digit EID Decoder (Luhn + Mod-97)** | Validates 18–20 digit SIM ICCIDs via Luhn checksum with UK/HK/US carrier prefix hints, and verifies 32-digit eSIM EIDs via GSMA SGP.22 ISO 7064 Mod-97 | [Decode ICCID/EID](https://getgiffgaff.com/en/tools/iccid-eid-decoder/?utm_source=dist_github) |
 
 ### 7.2 2026–2027 Physical SIM Real-World Use-Case Quick Reference
@@ -205,7 +205,7 @@ Every utility runs locally in your browser with **zero registration, zero server
 | **Official `£10` 16-Digit Electronic Voucher** *(Digital Code)* | **¥159** *(zero shipping)* | **Yes** — redeems directly for **`£10` PAYG Airtime Credit** on `giffgaff.com/activate` or `giffgaff.com/buy/redeem` | **No** | Activating a blank G0 SIM when China bank cards fail 3DS2, or topping up an existing giffgaff account | [Voucher Spec (ZH)](https://getgiffgaff.com/shop/giffgaff-voucher/) · [Card-Free Math](https://getgiffgaff.com/en/guides/buy-pre-activated-giffgaff-sim-without-uk-card/) |
 | **US ENC Mobile Physical SIM (`+1`)** *(Apple iPhone SKU)* | **¥149** *(+ China courier)* | **Separate** — carrier USD plan/top-up paid directly under official ENC Mobile tariffs | **Carrier rules apply** | Native US `+1` (T-Mobile US MVNO) via Wi-Fi Calling; requires **unlocked Apple iPhone** & genuine compliant US E911 address | [US ENC Spec (ZH)](https://getgiffgaff.com/shop/us-enc/) · [ENC vs Tello vs giffgaff](https://getgiffgaff.com/en/guides/enc-vs-tello-us-sim-comparison/) |
 
-- **Ongoing Carrier Keep-Number Tariff (UK giffgaff PAYG)**: `£0`/month base fee; sending **1 standard cellular SMS (`30p`) every 5–6 calendar months** costs **`~£0.60/year`**, deducted directly from your existing `£10` GBP Airtime Credit. Run custom math in the [G0 / G2 Cash Cost Calculator](https://getgiffgaff.com/tools/g0-g2-total-cost/).
+- **Ongoing Carrier Keep-Number Tariff (UK giffgaff PAYG)**: `£0`/month base fee; sending **1 standard cellular SMS (`30p`) every 5–6 calendar months** costs **`~£0.60/year`**, deducted directly from your existing `£10` GBP Airtime Credit. Run custom math in the [G0 / G2 Cash Cost Calculator](https://getgiffgaff.com/en/tools/g0-g2-total-cost/?utm_source=dist_github).
 
 ### 7.4 Further Bilingual Guides & Official References
 
