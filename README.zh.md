@@ -59,7 +59,7 @@
 | 操作类型 | 中国大陆漫游费率（从 Credit 扣费） | 是否重置 6 个月保号计时？ | 关键防坑提醒 |
 | :--- | :--- | :---: | :--- |
 | **接收短信（收验证码）** | **免费（`£0`）** | ❌ **不重置** | **新手头号误区**：只收免费验证码短信不算计费行为，满 6 个自然月照样回收号码 |
-| **发送普通蜂窝短信** | **`£0.30` / 条** | ✅ **有效重置** | 最低成本保号法（每 5 个月发 1 条 ≈ `60p/年`）；发完去 Usage Statement 核对扣费 |
+| **发送普通蜂窝短信** | **`£0.30` / 条** | ✅ **有效重置** | 最低成本保号法（每 5 个月发 1 条，如按 `30p`/条计发 2 条约 `60p`，以官方实时资费为准）；发完去 Usage Statement 核对扣费 |
 | **拨打 / 接听漫游电话** | **`£1.00` / 分钟** | ✅ **有效重置** | 陌生海外来电切勿接听；若开启了语音信箱，拒接/漏接转入信箱也可能按漫游计费 |
 | **收听语音信箱（`443`）** | **`£1.00` / 分钟** | ✅ **有效重置** | 长期在境外漫游建议联系官方 Agent 关闭语音信箱 |
 | **移动数据漫游流量** | **`£0.20` / MB**（约 `£200/GB` 量级！） | ✅ **有效重置** | **请保持该卡数据漫游关闭**，后台跑 50MB 流量即可清空 `£10` 话费 |
@@ -179,17 +179,17 @@ python3 scripts/generate_reminder_ics.py \
 
 ### 7.3 透明成本对比表 —— 35 款参考目录（含 10 款主推透明 SKU 及人工询价档位）
 
-> **币种与定价主体分离说明**：`getgiffgaff.com` 全站维护 **35 款参考目录（含 10 款主推透明 SKU 及人工询价档位）**。下表中的 **人民币（`¥`）价格** 均为独立第三方站点 [getgiffgaff.com/shop/](https://getgiffgaff.com/shop/) 的零售参考价（无自动购物车，付款前 1 对 1 书面确认批次与现货；实体卡国内顺丰/中通运费按收货省份另行确认，**纯电子充值券 0 运费**），与英国 giffgaff 官方收取的 **英镑（`£`）** 话费充值/套餐、美国 ENC 官方收取的 **美元（`$`）** 套餐严格分离。
+> **币种与定价主体分离说明**：`getgiffgaff.com` 当前公开展示 **英国 4 个方案及港美 6 款精选（旧入口提到的 35 款不代表当日全在售，请付款前确认库存）**。下表中的 **人民币（`¥`）价格** 均为独立第三方站点 [getgiffgaff.com/shop/](https://getgiffgaff.com/shop/) 的零售参考价（无自动购物车，付款前经企业微信 1 对 1 书面确认批次与现货；实体卡国内顺丰/中通运费按收货省份另行确认，**纯电子充值券 0 运费**），与英国 giffgaff 官方收取的 **英镑（`£`）** 话费充值/套餐、美国 ENC 官方收取的 **美元（`$`）** 套餐严格分离。
 
 | 核心方案 / SKU | 人民币零售参考价 (`getgiffgaff.com`) | 是否已含运营商首充话费余额？ | 是否需要自备外币 3DS 银行卡？ | 适用人群与核心差异 | 规格与测算入口 |
 | :--- | :--- | :--- | :---: | :--- | :--- |
-| **G2 预激活含余额成品卡**<br>*(即插即用 · 省 ¥30)* | **¥218** *(+ 国内快递费)* | **已含** — 独立单卡新开绝不复用，发前逐卡核验约 `£10–£14` PAYG 余额与激活日期 | **不需要** | 没有外币卡、不想卡在激活网页与 3DS 拒付的用户；比“白卡+零售电子券”**立省 ¥30**，到手执行 4 步接管大幅降低找回风险 | [G2 详情页](https://getgiffgaff.com/shop/giffgaff-g2/) · [无外币卡算账对比](https://getgiffgaff.com/guides/buy-giffgaff-without-foreign-credit-card/) |
-| **G0 白卡 + `£10` 官方电子券套装**<br>*(本人首封邮箱激活)* | **¥248** *(+ 国内快递费)*<br>*(`¥89` 白卡 + `¥159` 电子券)* | **已含** — 含 1 张 16 位官方 `£10` 电子充值券，激活时直接兑入 `£10` PAYG Credit | **不需要** | 无外币卡或国内卡被 3DS2 拒付，同时坚持从零用自己首封邮箱亲手走完 `giffgaff.com/activate` 的用户 | [G0+£10 套装页](https://getgiffgaff.com/shop/giffgaff-g0-voucher-combo/) · [3DS 拒付急救](https://getgiffgaff.com/guides/giffgaff-china-bank-3ds-activation-failed/) |
-| **G0 未激活空白实体卡**<br>*(自助外币卡激活 / 换卡)* | **¥89** *(+ 国内快递费)* | **不含** — 激活时需买家自行向 giffgaff 官网支付最低 **`£10` 英镑首充**（若用于老号 SIM Swap 换卡则运营商收 `£0`） | **需要**<br>*(有效外币 Visa/MC 或 PayPal)* | 手头已有稳定外币 3DS 信用卡/PayPal 的用户，或老号实体卡损坏/eSIM 误删需做 **SIM Swap 补换卡** 的用户 | [G0 白卡页](https://getgiffgaff.com/shop/giffgaff-g0/) · [白卡 vs 成品卡横评](https://getgiffgaff.com/guides/giffgaff-blank-sim-vs-activated-sim/) |
-| **`£10` 官方 16 位电子充值券**<br>*(纯数字发码 · 0 运费)* | **¥159** *(0 运费)* | **对应 `£10` 英镑话费** — 在 `giffgaff.com/activate` 或 `giffgaff.com/buy/redeem` 兑换为 `£10` PAYG Credit | **不需要** | 手头已有空白卡但国内银行卡 3DS 扣款失败，或现有 giffgaff 账号补充英镑 Credit 余额 | [£10 充值券页](https://getgiffgaff.com/shop/giffgaff-voucher/) · [充值券使用教程](https://getgiffgaff.com/guides/giffgaff-topup-voucher/) |
+| **G2 已开通含余额成品卡**<br>*(发前核验余额 · 需交接账户)* | **¥218** *(+ 国内快递费)* | **已含** — 已开通，发前逐卡核验实际余额（价目列约 `£10–£14`）与激活日期 | **不需要** | 希望省去新卡激活步骤的用户；下单前先核对实际余额与激活日，到手按 4 步完成账户移交 | [G2 详情页](https://getgiffgaff.com/shop/giffgaff-g2/) · [无外币卡算账对比](https://getgiffgaff.com/guides/buy-giffgaff-without-foreign-credit-card/) |
+| **G0 白卡 + `£10` 官方电子券套装**<br>*(本人首封邮箱激活)* | **¥248** *(+ 国内快递费)*<br>*(`¥89` 白卡 + `¥159` 电子券)* | **含 1 张 `£10` 电子券** — 快递寄卡、企业微信另发 16 位码，两件齐后再看官方激活页付款选项 | **按激活页选项核对** | 希望本人开户且已核对激活页兑换条件的用户；若用券买套餐须确保券面额足够 | [G0+£10 套装页](https://getgiffgaff.com/shop/giffgaff-g0-voucher-combo/) · [3DS 拒付急救](https://getgiffgaff.com/guides/giffgaff-china-bank-3ds-activation-failed/) |
+| **G0 未激活空白实体卡**<br>*(仅含卡费 · 运费另计)* | **¥89** *(+ 国内快递费)* | **不含** — 新号按官方页面选择套餐或充 Credit（最低 `£10`）；老号普通换卡无需重复付费（已报失进入官方补发先查原账号） | **按官方页面选择** | 希望用本人邮箱自助开户，或老号实体卡损坏/换机需做普通 **SIM Swap 换卡** 的用户 | [G0 白卡页](https://getgiffgaff.com/shop/giffgaff-g0/) · [白卡 vs 成品卡横评](https://getgiffgaff.com/guides/giffgaff-blank-sim-vs-activated-sim/) |
+| **`£10` 官方 16 位电子充值券**<br>*(纯数字发码 · 0 运费)* | **¥159** *(0 运费)* | **券面 `£10`** — 已有号码在 `giffgaff.com/buy/redeem` 兑入 Credit，新卡先核对激活页是否支持用券 | **不适用于已扣款待查场景** | 已有号码需加余额，或已确认新卡付款页支持用券的用户；已有券先查原订单，勿重复购买 | [£10 充值券页](https://getgiffgaff.com/shop/giffgaff-voucher/) · [充值券使用教程](https://getgiffgaff.com/guides/giffgaff-topup-voucher/) |
 | **美国 ENC Mobile 原生 `+1` 实体卡**<br>*(Apple iPhone 专项款)* | **¥149** *(+ 国内快递费)* | **分离计费** — 运营商美元月租/充值按 ENC Mobile 官方规则另计 | **按运营商规则** | 需要美国原生 `+1` 实体号（T-Mobile US 网络）开 Wi-Fi Calling 接美区银行/券商/AI 验证码；**仅限无锁 Apple iPhone + 真实合规美国 E911 地址** | [美国 ENC 页](https://getgiffgaff.com/shop/us-enc/) · [ENC vs Tello 成本对比](https://getgiffgaff.com/guides/enc-mobile-vs-tello-us-sim-cost/) |
 
-- **后续年度保号运营商资费（giffgaff PAYG）**：`£0` 月租；每 5 个自然月发 1 条普通国际蜂窝短信（`£0.30`/条），折合每年仅从卡内既有英镑余额扣约 **`£0.60/年`（约 ¥5–6/年）**。可用 [G0 / G2 现金总成本计算器](https://getgiffgaff.com/tools/g0-g2-total-cost/) 自填运费与使用频率精确试算。
+- **后续保号运营商资费参考（giffgaff PAYG）**：`£0` 月租；每 5 个自然月发 1 条普通国际蜂窝短信（按 `£0.30`/条计算，发 2 条合计约 `£0.60`，实际以官方实时漫游资费为准）。可用 [G0 / G2 现金总成本计算器](https://getgiffgaff.com/tools/g0-g2-total-cost/) 自填运费与使用频率试算。
 
 ### 7.4 延伸双语教程与官方权威链接
 
