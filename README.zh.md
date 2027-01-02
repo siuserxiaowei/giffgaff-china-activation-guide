@@ -7,7 +7,7 @@
 
 **语言切换**：**[English Flagship Guide](README.md)** · **简体中文**
 
-**核心入口**：[12 个免费免登录工具 (`/tools/`)](https://getgiffgaff.com/tools/) · [English Tools Hub (`/en/tools/`)](https://getgiffgaff.com/en/tools/) · [海外卡横评中心 (`/compare/`)](https://getgiffgaff.com/compare/) · [姊妹仓库：giffgaff 保号与日常排障百科](https://github.com/siuserxiaowei/giffgaff-keep-number-guide)
+**核心入口**：[12 个免费免登录工具 (`/tools/`)](https://getgiffgaff.com/tools/) · [English Tools Hub (`/en/tools/`)](https://getgiffgaff.com/en/tools/) · [公开核验数据集 (`datasets/`)](datasets/README.md) · [海外卡横评中心 (`/compare/`)](https://getgiffgaff.com/compare/) · [姊妹仓库：giffgaff 保号与日常排障百科](https://github.com/siuserxiaowei/giffgaff-keep-number-guide)
 
 > **独立第三方非官方声明**：本仓库由独立第三方双语英国/香港/美国实体 SIM 教程、免费工具与实体卡零售支持站 [getgiffgaff.com](https://getgiffgaff.com/) 维护，**非英国 giffgaff Ltd.、Virgin Media O2、美国电信美洲公司（ENC Mobile）或任何电信运营商官方组织，不代表官方客服**。所有实时漫游资费、Term 2.9 条款、30 天 PAC 携号转网与 90 天余额退款规则，请始终以 [giffgaff.com](https://www.giffgaff.com/) 与 [help.giffgaff.com](https://help.giffgaff.com/) 官方公示为准。
 
@@ -156,7 +156,7 @@ python3 scripts/generate_reminder_ics.py \
 | # | 工具名称 | 核心解决痛点 | Canonical 真实直达链接 |
 | :---: | :--- | :--- | :--- |
 | 1 | **国行手机与海外 SIM / eSIM 兼容性检测** | 核查 9 类手机销售版本（国行/港版/美版/全球版 iPhone 与安卓）× 6 类海外卡、原生 eSIM 限制与实体写卡器边界 | [打开兼容检测](https://getgiffgaff.com/tools/china-phone-sim-compatibility/) |
-| 2 | **30 秒智能海外保号 SIM 选卡器** | 基于 35 款参考目录，按使用地区、接码/开户用途、手机卡槽形态、激活偏好与预算筛选英/港/美实体卡 | [开始 30 秒选卡](https://getgiffgaff.com/tools/sim-selector/) |
+| 2 | **30 秒智能海外保号 SIM 选卡器** | 基于英国 4 款 + 港美 6 款精选目录，按使用地区、接码/开户用途、手机卡槽形态、激活偏好与预算筛选英/港/美实体卡 | [开始 30 秒选卡](https://getgiffgaff.com/tools/sim-selector/) |
 | 3 | **giffgaff eSIM 与机型区域兼容性检测** | 下单或换 eSIM 前精确核查机型与销售地区（含**国行 iPhone Air 纯 eSIM 无卡槽限制**与美版无卡槽机型） | [核查机型支持](https://getgiffgaff.com/tools/esim-compatibility/) |
 | 4 | **英国邮编 BS 7666 格式校验与激活辅助** | 本地校验英国 Postcode 标准语法（如 `SW1A 1AA`）与合规地址填写边界，避免激活表单格式报错 | [校验英国邮编](https://getgiffgaff.com/tools/uk-postcode/) |
 | 5 | **giffgaff G0 / G2 现金总成本计算器** | 单路径对比 G2 成品卡（`¥218`）、G0+`£10` 套装（`¥248`）与 G0 白卡（`¥89`）的人民币现金支出与英镑余额 | [对比 G0 vs G2](https://getgiffgaff.com/tools/g0-g2-total-cost/) |
@@ -177,9 +177,9 @@ python3 scripts/generate_reminder_ics.py \
 | **英国留学行前准备与落地衔接**<br>*(学校 Portal、签证/住宿联系、希思罗落地即联网)* | 出发前在国内即可拿到真实可用的 `+44` 手机号写入申请表与银行预约；落地英国后可在同一账号内直接加购英国月度流量套餐（Plan）。 | 在国内停留期间务必选 `Pay As You Go`（0 月租充 Credit），**切勿提前几个月开英国月度 Plan**；起飞当天或落地希思罗后再开启英国本地套餐。 | [英国留学行前已激活卡指南](https://getgiffgaff.com/guides/uk-study-pre-departure-giffgaff-activated-sim/) · [希思罗机场落地联网](https://getgiffgaff.com/guides/uk-sim-at-heathrow/) · [离英回国前 PAC 保号](https://getgiffgaff.com/guides/keep-uk-number-before-leaving-uk-port-to-giffgaff-pac/) |
 | **国行 iPhone / 安卓双卡防扣费**<br>*(含国行 iPhone Air 纯 eSIM 硬件边界)* | 国行无锁实体双卡手机插卡即连中国移动/中国联通，国内收短信 `£0` 免费，无需折腾 Wi-Fi Calling。 | 插卡 30 秒内必关 **3 大隐形扣费源**：① 数据漫游与“允许切换蜂窝数据”（防 `20p/MB` 偷跑）；② iPhone 信息与 FaceTime 取消勾选 `+44`（防每次 `30p` 静默国际激活短信）；③ 境外语音信箱（防漏接来电转信箱 `£1/分钟`）。**注：国行 iPhone Air 无实体卡槽且受限于大陆 eSIM 规范，不可插实体卡或写卡器，切勿尝试违规绕过地理围栏，建议配一台无锁备用实体卡槽手机。** | [插卡后必做 4 件事](https://getgiffgaff.com/blog/giffgaff-after-activation/) · [iMessage 静默扣 30p 修复](https://getgiffgaff.com/guides/uk-number-imessage-activation-deduction-fix/) · [国行 iPhone Air 海外卡指南](https://getgiffgaff.com/guides/iphone-air-china-esim-overseas-sim-guide/) |
 
-### 7.3 透明成本对比表 —— 35 款参考目录（含 10 款主推透明 SKU 及人工询价档位）
+### 7.3 透明成本对比表 —— 英国 4 款 + 港美 6 款精选
 
-> **币种与定价主体分离说明**：`getgiffgaff.com` 当前公开展示 **英国 4 个方案及港美 6 款精选（旧入口提到的 35 款不代表当日全在售，请付款前确认库存）**。下表中的 **人民币（`¥`）价格** 均为独立第三方站点 [getgiffgaff.com/shop/](https://getgiffgaff.com/shop/) 的零售参考价（无自动购物车，付款前经企业微信 1 对 1 书面确认批次与现货；实体卡国内顺丰/中通运费按收货省份另行确认，**纯电子充值券 0 运费**），与英国 giffgaff 官方收取的 **英镑（`£`）** 话费充值/套餐、美国 ENC 官方收取的 **美元（`$`）** 套餐严格分离。
+> **币种与定价主体分离说明**：`getgiffgaff.com` 当前公开展示 **英国 4 款 + 港美 6 款精选**（所有在售批次与现货请付款前经企业微信 1 对 1 书面确认）。下表中的 **人民币（`¥`）价格** 均为独立第三方站点 [getgiffgaff.com/shop/](https://getgiffgaff.com/shop/) 的零售参考价（无自动购物车，付款前经企业微信 1 对 1 书面确认批次与现货；实体卡国内顺丰/中通运费按收货省份另行确认，**纯电子充值券 0 运费**），与英国 giffgaff 官方收取的 **英镑（`£`）** 话费充值/套餐、美国 ENC 官方收取的 **美元（`$`）** 套餐严格分离。
 
 | 核心方案 / SKU | 人民币零售参考价 (`getgiffgaff.com`) | 是否已含运营商首充话费余额？ | 是否需要自备外币 3DS 银行卡？ | 适用人群与核心差异 | 规格与测算入口 |
 | :--- | :--- | :--- | :---: | :--- | :--- |
@@ -194,10 +194,21 @@ python3 scripts/generate_reminder_ics.py \
 ### 7.4 延伸双语教程与官方权威链接
 
 - **12 款免登录浏览器工具总入口**：[中文工具中心 (`/tools/`)](https://getgiffgaff.com/tools/) · [English Tools Hub (`/en/tools/`)](https://getgiffgaff.com/en/tools/)
-- **英 / 港 / 美 / 新海外保号卡横评中心**：[海外手机卡对比中心 (`/compare/`)](https://getgiffgaff.com/compare/) · [35 款参考目录全量对比矩阵](https://getgiffgaff.com/guides/sim-compare-matrix/)
-- **中文全量教程 / QA / 透明参考目录（含 10 款主推透明 SKU 及人工询价档位）**：[教程总目录 (`/guides/`)](https://getgiffgaff.com/guides/) · [问答中心 (`/qa/`)](https://getgiffgaff.com/qa/) · [商城参考目录 (`/shop/`)](https://getgiffgaff.com/shop/) · [企业/团队采购说明 (`/enterprise/`)](https://getgiffgaff.com/enterprise/)
+- **英 / 港 / 美 / 新海外保号卡横评中心**：[海外手机卡对比中心 (`/compare/`)](https://getgiffgaff.com/compare/) · [英国 4 款 + 港美 6 款精选对比矩阵](https://getgiffgaff.com/guides/sim-compare-matrix/)
+- **中文全量教程 / QA / 透明参考目录（英国 4 款 + 港美 6 款精选）**：[教程总目录 (`/guides/`)](https://getgiffgaff.com/guides/) · [问答中心 (`/qa/`)](https://getgiffgaff.com/qa/) · [商城参考目录 (`/shop/`)](https://getgiffgaff.com/shop/) · [企业/团队采购说明 (`/enterprise/`)](https://getgiffgaff.com/enterprise/)
 - **姊妹开源仓库**：[siuserxiaowei/giffgaff-keep-number-guide（保号与日常排障全书）](https://github.com/siuserxiaowei/giffgaff-keep-number-guide)
 - **英国 giffgaff 官方权威页面**：[官方激活页](https://www.giffgaff.com/activate) · [官方漫游资费查询](https://www.giffgaff.com/roaming-charges) · [官方帮助中心](https://help.giffgaff.com/) · [官方服务条款 Terms](https://www.giffgaff.com/boiler-plate/terms)
+
+## 已核验开源数据集（`datasets/`）
+
+本仓库在 [`datasets/`](datasets/README.md) 目录公开了 5 份独立调研与横向对比数据集（附官方运营商/厂商文档溯源链接）：
+
+- [`datasets/README.md`](datasets/README.md) — 公开研究数据集索引
+- [`datasets/01-iphone-esim-regions.md`](datasets/01-iphone-esim-regions.md) — 42 个地区版本 iPhone eSIM 兼容性与卡槽规格
+- [`datasets/02-uk-sim-seven-brands.md`](datasets/02-uk-sim-seven-brands.md) — 英国 7 大主流运营商 SIM 套餐与欧盟漫游对比
+- [`datasets/03-giffgaff-roaming-five-destinations.md`](datasets/03-giffgaff-roaming-five-destinations.md) — giffgaff 五大海外目的地漫游资费拆解
+- [`datasets/04-uk-banking-sms-app-triage.md`](datasets/04-uk-banking-sms-app-triage.md) — 英国银行（HSBC / Monzo / Chase UK）短信、App 与设备验证排障
+- [`datasets/05-four-sims-360-day-cost.md`](datasets/05-four-sims-360-day-cost.md) — SoSIM / Club Sim / Ultra PayGo / giffgaff 360 天成本模型
 
 ## 开源许可
 
